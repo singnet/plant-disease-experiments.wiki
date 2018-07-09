@@ -18,10 +18,12 @@ The candidate models are
 * U-Net
 * VGG U-Net
 
-To test these Approaches we collected sample data set consisting of plant image and their respective markers like shown below.
+To test these Approaches we collected sample data set consisting of plant image and their respective markers as shown below.
 
 <img src="https://github.com/spMohanty/PlantVillage-Dataset/blob/master/raw/color/Blueberry___healthy/008c85d0-a954-4127-bd26-861dc8a1e6ff___RS_HL%202431.JPG"/> <img src="https://image.ibb.co/n85vCT/008c85d0_a954_4127_bd26_861dc8a1e6ff_RS_HL_2431.jpg" width=256 height=256 />
 
-but this approach completely  under performs when the images we use have real time background . for example 
+but this approach completely  underperforms when the images we use have the real-time background . for example 
 
 <img src="https://preview.ibb.co/kCALCT/IMG_1450.jpg" width=250 height=250 /> <img src="https://preview.ibb.co/kFexsT/IMG_1450.jpg" width=250 height=250 />
+
+For this problem, we are thinking of labeling dataset manually 
