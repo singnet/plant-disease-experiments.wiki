@@ -24,6 +24,6 @@ To test these Approaches we collected sample data set consisting of plant image 
 
 but this approach completely  underperforms when the images we use have the real-time background . for example 
 
-<img src="https://preview.ibb.co/kCALCT/IMG_1450.jpg" width=250 height=250 /> <img src="https://preview.ibb.co/kFexsT/IMG_1450.jpg" width=250 height=250 />
+<img src="https://image.ibb.co/nGaLU8/IMG_1417.jpg" width=250 height=250 /> <img src="https://image.ibb.co/cmNdGo/IMG_20180709_154235.jpg" width=250 height=250 />
 
 For this problem, we are thinking of labeling dataset manually 
