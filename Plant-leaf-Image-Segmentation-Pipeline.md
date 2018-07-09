@@ -1,0 +1,27 @@
+Before we feed the plant image to be classified on the Plant Deasise Recognition Network [Here](https://github.com/singnet/plant-disease-experiments/tree/master/Plant_Disease_Detection_Benchmark_models). we need to segment them to avoid different background scenarios that the model is not trained for 
+ 
+
+
+ ![](https://github.com/spMohanty/PlantVillage-Dataset/blob/master/raw/color/Apple___Cedar_apple_rust/0340baaa-e9cc-4c04-8f9b-c204180d9ae3___FREC_C.Rust%203805.JPG) <img src="https://image.ibb.co/iti46o/IMG_1421.jpg" width=256 height=256/>
+
+
+_The image in the left shows the training image and the image in the right shows sample real life image_
+
+
+To avoid this Problem we need to segment the desired image before the recognition process and to do that we have reviewed the following Approaches and the core idea is to do pixel wise classification on the plant leaf image .
+
+The candidate models are 
+* FCN8
+* FCN32
+* Simple Segnet
+* VGG Segnet
+* U-Net
+* VGG U-Net
+
+To test these Approaches we collected sample data set consisting of plant image and their respective markers like shown below.
+
+<img src="https://github.com/spMohanty/PlantVillage-Dataset/blob/master/raw/color/Blueberry___healthy/008c85d0-a954-4127-bd26-861dc8a1e6ff___RS_HL%202431.JPG"/> <img src="https://image.ibb.co/n85vCT/008c85d0_a954_4127_bd26_861dc8a1e6ff_RS_HL_2431.jpg" width=256 height=256 />
+
+but this approach completely  under performs when the images we use have real time background . for example 
+
+<img src="https://preview.ibb.co/kCALCT/IMG_1450.jpg" width=250 height=250 /> <img src="https://preview.ibb.co/kFexsT/IMG_1450.jpg" width=250 height=250 />
