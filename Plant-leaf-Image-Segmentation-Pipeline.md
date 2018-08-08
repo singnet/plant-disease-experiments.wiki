@@ -34,4 +34,6 @@ We have implemented a segmentation technique based on vegetation color index to 
 
 The main limitations of this approach are
 * when an image contains more than one leaves, especially when the surrounding is full of leaves
-* some images with very bad lighting on the leaves  
+* some images with very bad lighting on the leaves(too bright or too dark)
+
+![Apple leaf infected with black rot](https://github.com/YaredTaddese/leaf-image-segmentation/blob/22830b97506e49e82b2ceb06a2d7704c3a645ec7/testing_files/apple_black_rot.JPG) ![Segmented apple leaf with black rot](https://github.com/YaredTaddese/leaf-image-segmentation/blob/22830b97506e49e82b2ceb06a2d7704c3a645ec7/testing_files/apple_black_rot_marked.JPG)  
