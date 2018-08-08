@@ -26,4 +26,12 @@ but this approach completely  underperforms when the images we use have the real
 
 <img src="https://image.ibb.co/nGaLU8/IMG_1417.jpg" width=250 height=250 /> <img src="https://image.ibb.co/cmNdGo/IMG_20180709_154235.jpg" width=250 height=250 />
 
-For this problem, we are thinking of labeling dataset manually 
+For this problem, we are thinking of labeling dataset manually
+
+## Leaf segmentation based on vegetation color index
+
+We have implemented a segmentation technique based on vegetation color index to segment leaves from an image. This approach pretty much performs well with a single leaf in an image, even with infected leaves that have spots.
+
+The main limitations of this approach are
+* when an image contains more than one leaves, especially when the surrounding is full of leaves
+* some images with very bad lighting on the leaves  
